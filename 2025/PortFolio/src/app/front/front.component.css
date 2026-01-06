@@ -1,0 +1,84 @@
+.navbar {
+    color: black;
+    display: flex;
+    background-color: #ffffff;
+    padding: 20px;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.btn-resume {
+    background-color: black; 
+    color: white; 
+    width: 3cm;
+    border: 2px solid black;
+    text-decoration: none;
+}
+
+/* Remove transitions */
+.btn-resume:hover {
+    background-color: white;
+    color: black;
+    border: 2px solid black;
+    text-decoration: none;
+}
+
+/* Other styles remain unchanged */
+.nav-1 {
+    padding-left: 1rem;
+    font-size: 2rem;
+    font-family: cursive;
+    font-weight: 600;
+}
+
+.list {
+    padding-left: 1cm;
+    font-family: monospace;
+    font-size: 21px;
+    font-weight: 100;
+    display: flex;
+    flex-wrap: wrap;
+    list-style: none;
+    margin: 0;
+    gap: 40px;
+}
+
+/* HR styles */
+hr {
+    box-shadow: 0px -20px 1px 1.5px #d1d1d1;
+    border: none;
+    height: 0px;
+}
+
+/* Underline styles */
+a {
+    position: relative;
+    color: black;
+    padding: 0.2em 0;
+    text-decoration: none;
+    font-size: 16px;
+}
+
+/* Left to Right Animation */
+a::after {
+    content: '';
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 0;
+    height: 2px;
+    background-color: #f751db; /* Underline color */
+    transition: width 0.3s ease-in-out;
+    
+}
+
+/* Animate underline width only for 'item' */
+.item:hover::after,
+.item:focus::after {
+    width: 100%;
+}
+.item:hover,
+.item:focus{
+    color:#ff01d5; /* Slight increase in font size */
+}
+

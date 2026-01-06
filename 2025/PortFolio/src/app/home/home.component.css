@@ -1,0 +1,201 @@
+/* General Styles */
+.main {
+    margin: 0;
+    padding: 0;
+    overflow-y: hidden;
+    cursor: default;
+    height: 82.5vh;
+    width: 100%;
+    overflow-x: hidden;
+}
+
+.detail {
+    padding-left: 5rem; /* Responsive padding */
+    padding-top:7rem;
+}
+
+.name {
+    font-size: 3rem; /* Responsive font size */
+    font-family: monospace;
+    font-weight: 700;
+    margin-bottom: 1rem;
+    transition: all .60s ease-in-out;
+}
+
+/* name hovering effects */
+.name:hover{
+    /* box-shadow: 0px 5px 13px 9px #f751db; */
+    text-shadow: 1.5px 1.5px #000000;
+    font-size:3.08rem;
+    padding-left:5px;
+    color:#f751db;
+    transition: all .40s ease-in-out;
+    cursor:pointer;
+}
+
+.role {
+    font-size: 1.5rem;
+    margin-bottom: 1rem;
+}
+
+/* Typewriter Effect */
+.typewriter {
+    overflow: hidden; /* Ensures the content is not revealed until the animation */
+    border-right: 0.10em solid; /* The typewriter cursor */
+    white-space: nowrap; /* Keeps the content on a single line */
+    margin: 0 auto; /* Centers the effect */
+    display: inline-block; /* Prevent cursor from moving out of bounds */
+    animation: typing 3.2s steps(30, end), blink-caret 0.5s step-end infinite;
+}
+
+@keyframes typing {
+    from {
+        width: 0;
+    }
+    to {
+        width: 100%; /* Ends at the text width */
+    }
+}
+
+@keyframes blink-caret {
+    from, to {
+        border-color: transparent;
+    }
+    55% {
+        border-color: black;
+    }
+}
+
+/* Button Styles */
+.btn {
+    background-color: rgb(255, 255, 255);
+    color: rgb(0, 0, 0);
+    width: 10rem; /* Use responsive unit */
+    text-decoration: none;
+    border: 2px solid rgb(0, 0, 0);
+    text-align: center;
+    display: inline-block;
+    margin: 1rem auto; /* Center button on smaller screens */
+    transition: all .40s ease-in-out;
+    box-shadow: 6px 5px 1px 1px #000000;
+}
+
+.btn:hover {
+    width:9.5rem;
+    margin: .7rem auto;
+    font-size:.9rem;
+    transition: all .40s ease-in-out;
+    cursor:pointer;
+}
+
+/* Image Styles */
+img {
+    height:2rem;
+    width: 2rem;
+}
+
+.detail-card{
+    height: 29rem;
+    width: 67%;
+    padding: 0rem;
+    background-color: black;
+    color: #ffffff;
+    text-align: center;
+    border: solid 1px rgb(0, 0, 0);
+    transition: all .30s ease-in-out;
+    box-shadow: 41px 31px 0px 0px #f751db;
+    border-radius: 3rem;
+}
+
+.detail-card:hover{
+    height: 28rem;
+    width: 65%;
+    background-color:white;
+    color: rgb(0, 0, 0);
+    box-shadow: 41px 31px .5px 0px #000000;
+    transition: all .30s ease-in-out;
+    cursor:pointer;
+}
+
+
+.profile-image{
+    height: 15rem;
+    padding:1rem
+}
+
+.p-img{
+    height:100%;
+    width:12.8rem;
+    border-radius:50%;
+}
+
+.details-card{
+    font-size: 1.1rem;
+    font-style: italic;
+    font-family: ui-monospace;
+    text-align: center;
+    padding: 1rem;
+}
+
+
+/* Responsive Design */
+
+@media (max-width: 1300px) {
+    .typewriter{
+        white-space:unset;
+        overflow: hidden;
+        letter-spacing: 0.4em; 
+    }
+    .name {
+        font-size: 2.5rem; /* Smaller font for smaller screens */
+    }
+
+}
+
+@media (max-width: 768px) {
+    .detail {
+        padding: 1rem; /* Smaller padding for mobile screens */
+    }
+
+    .name {
+        font-size: 2.5rem; /* Smaller font for smaller screens */
+    }
+
+    .role {
+        font-size: 1.2rem;
+    }
+
+    .btn {
+        width: 8rem; /* Adjust button size */
+    }
+    .typewriter{
+        white-space:unset;
+    }
+    .details-card{
+        font-size: 10px;
+        padding: 0;
+    }
+    .profile-image{
+        height: 7rem;
+        width:5rem;
+    }
+}
+
+@media (max-width: 480px) {
+    .name {
+        font-size: 2rem;
+    }
+
+    .role {
+        font-size: 1rem;
+    }
+
+    .btn {
+        width: 100%; /* Full-width button for very small screens */
+    }
+
+    .typewriter{
+        white-space:unset;
+        letter-spacing: 0.13em;
+    }
+}

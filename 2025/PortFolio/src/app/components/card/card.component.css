@@ -1,0 +1,55 @@
+
+.main{
+    padding:.7rem;
+    overflow: hidden;
+}
+
+.card{
+    padding:1rem;
+    transition: all .40s ease-in-out;
+    background: #ffffff;
+    color:rgb(0, 0, 0);
+    overflow: hidden;
+    height:9rem;
+}
+
+img{
+    height:3rem;   
+    transition: all .40s ease-in-out;
+}
+
+.head{
+    color:rgb(0, 0, 0);
+    letter-spacing: 2px;
+    font-weight: 400;
+    font-size: 20px;
+    text-transform: uppercase;
+    font-family: Jost, sans-serif;
+    transition: all .40s ease-in-out;
+}
+
+.details{   
+    font-family: sans-serif;
+    text-align: justify;
+}
+
+.card:hover{
+    transition: all .40s ease-in-out;
+    box-shadow: 11px 11px 0px 0px #ff2aed;
+    background:rgb(0, 0, 0);
+    color:rgb(255, 255, 255);
+    padding:1.3rem;
+    cursor:pointer;
+
+    .head{
+        color:rgb(255, 255, 255);
+        font-size: 22px;
+        transition: all .40s ease-in-out;
+    }
+    img{
+        height:3.5rem;
+        transition: all .40s ease-in-out;
+    }
+    
+
+}

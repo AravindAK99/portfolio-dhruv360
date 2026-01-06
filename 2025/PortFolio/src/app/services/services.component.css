@@ -1,0 +1,36 @@
+.main{
+    margin: 0; /* Removes extra margin */
+    padding: 1rem; /* Removes extra padding */
+    cursor:auto;
+    
+}
+body {
+    overflow: hidden; /* Disables scrolling */
+}
+
+
+.detail{
+    padding-left:2rem;
+}
+
+.head{
+    letter-spacing: 2px;
+    font-weight: 400;
+    font-size: 20px;
+    text-transform: uppercase;
+    font-family: Jost, sans-serif;
+    color:rgb(147, 147, 147)
+}
+
+.service-detail{
+    font-size:1.5rem;
+    font-weight:500px;
+    text-align:justify;
+    width:fit-content;  
+}
+
+.cards{
+    height:fit-content;
+    padding:.2rem;
+    
+}
